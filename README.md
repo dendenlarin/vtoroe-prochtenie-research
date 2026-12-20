@@ -15,6 +15,8 @@
 
 <a href="https://github.com/dendenlarin/na-bereste-research">На бересте</a>
 
+<a href="https://github.com/dendenlarin/staraya-russa-research">Старая Русса</a>
+
 <a href="https://github.com/dendenlarin/rukoy-cheloveka-research">Рукой человека</a>
 
 <a href="https://github.com/dendenlarin/s-poluslova-research">С полуслова</a>
