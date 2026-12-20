@@ -27,7 +27,7 @@ def check(record):
                 continue
             if not isinstance(item, dict):
                 raise ValueError(key)
-            for field in ("url", "version", "rights"):
+            for field in ("author", "url", "version", "rights"):
                 filled(item.get(field), field)
             url = urlsplit(item["url"])
             if url.scheme != "https" or not url.hostname or url.username is not None:
