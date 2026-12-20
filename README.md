@@ -11,6 +11,8 @@
 
 <a href="https://github.com/dendenlarin/meteorika-research">Метеорика</a>
 
+<a href="https://github.com/dendenlarin/blizhniy-kosmos-research">Ближний космос</a>
+
 <a href="https://github.com/dendenlarin/v-dvuh-slovah-research">В двух словах</a>
 
 <a href="https://github.com/dendenlarin/na-bereste-research">На бересте</a>
